@@ -1,0 +1,79 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #1a1a1a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 15px;
+}
+
+.rsvp-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+    width: 100%;
+    max-width: 440px;
+}
+
+h1 { color: #d35400; text-align: center; margin-top: 0; }
+
+.intro-text {
+    text-align: center;
+    font-style: italic;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.event-details p {
+    margin: 10px 0;
+    font-size: 1.05rem;
+    color: #222;
+}
+
+.notice {
+    background-color: #d35400;
+    color: #fff;
+    padding: 12px;
+    border-radius: 4px;
+    margin-top: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+hr { border: 0; border-top: 1px solid #eee; margin: 25px 0; }
+
+label { display: block; margin: 15px 0 5px; font-weight: bold; }
+
+input[type="text"], select {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #f0f0f0;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+button {
+    background-color: #d35400;
+    color: white;
+    padding: 16px;
+    border: none;
+    border-radius: 6px;
+    width: 100%;
+    margin-top: 25px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.share-btn {
+    background-color: #25D366; /* WhatsApp Green */
+    margin-top: 15px;
+}
+
+button:hover { opacity: 0.9; }
+
+#thank-you { text-align: center; }
